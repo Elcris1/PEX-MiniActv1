@@ -1,6 +1,12 @@
 <resources>
     <string name="app_name">TestAccelerometreCompose</string>
     <string name="shake">Shake to get a toast and to switch color</string>
+    <string name="no_accelerometer">Sorry, there is no accelerometer</string>
+    <string name="resolution_txt">Resolution: %f</string>
+    <string name="range_txt">Mesurement range: %f</string>
+    <string name="consumption_txt">Consumption: %f</string>
+    <string name="light_sensor">Light sensor available. Maximum measurement range: %f</string>
+    <string name="no_light_sensor">Sorry, there is no light sensor</string>
     <string name="shuffed">Device was shuffed</string>
     <string name="changAcc">Un canvi en la precisio del sensor de llum ha estat produit. Nou valor enter = %d </string>
 </resources>
